@@ -354,4 +354,5 @@ export {
   ChartLegend,
   ChartLegendContent,
   ChartStyle,
+  getPayloadConfigFromPayload,
 }
