@@ -5,6 +5,13 @@ import * as ProgressPrimitive from "@radix-ui/react-progress"
 
 import { cn } from "@/lib/utils"
 
+/**
+ * Renders a styled progress bar whose indicator reflects a completion percentage.
+ *
+ * @param className - Additional CSS class names applied to the progress root
+ * @param value - Completion percentage between 0 and 100; defaults to 0 when undefined
+ * @returns A ProgressPrimitive.Root element with an indicator positioned to represent `value` percent complete
+ */
 function Progress({
   className,
   value,
