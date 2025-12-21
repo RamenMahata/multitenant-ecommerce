@@ -2,6 +2,16 @@ import * as React from "react"
 
 import { cn } from "@/lib/utils"
 
+/**
+ * Renders a styled textarea element that accepts and forwards standard textarea props.
+ *
+ * The component applies a default set of utility classes for appearance, accessibility, and responsive text sizing,
+ * and merges any additional classes provided via `className`.
+ *
+ * @param className - Additional CSS class names to merge with the component's default classes.
+ * @param props - All other native textarea props which are forwarded to the underlying element.
+ * @returns The rendered textarea element with merged classes and forwarded props.
+ */
 function Textarea({ className, ...props }: React.ComponentProps<"textarea">) {
   return (
     <textarea

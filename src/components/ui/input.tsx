@@ -2,6 +2,12 @@ import * as React from "react"
 
 import { cn } from "@/lib/utils"
 
+/**
+ * Renders a styled text input that accepts all native input props and merges custom classes.
+ *
+ * @param className - Additional CSS classes to append to the component's computed class list
+ * @returns The configured input element with merged classes, data-slot="input", and all forwarded props
+ */
 function Input({ className, type, ...props }: React.ComponentProps<"input">) {
   return (
     <input
